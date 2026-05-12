@@ -1,0 +1,37 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime state
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Build artifacts
+bin/
+dist/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go artifacts
+*.test
+*.prof
+coverage.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Local agent metadata
+.agents/
+.codex/
